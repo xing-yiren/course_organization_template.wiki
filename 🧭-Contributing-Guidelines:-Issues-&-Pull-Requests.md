@@ -57,10 +57,10 @@ Follow the steps below for a clean and reviewable contribution process.
 - Clone your fork and add upstream:
 
 ```bash
-# On GitHub: click "Fork" on the top right
 git clone git@github.com:your-username/repo-name.git
 cd repo-name
 git remote add upstream git@github.com:original-owner/repo-name.git
+# Check all the remote repositories
 git remote -v
 ```
 
