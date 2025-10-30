@@ -1,5 +1,3 @@
-# 🧭 Contributing Guidelines: Issues & Pull Requests
-
 Thank you for contributing to this learning repository!  
 This guide outlines the standard process for submitting **Issues** and **Pull Requests (PRs)** to ensure smooth collaboration and consistent quality.
 
